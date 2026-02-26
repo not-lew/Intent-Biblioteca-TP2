@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Catálogo de Leituras</string>
+    <string name="titulo_tela_cadastro">Novo registro de livro</string>
+    <string name="hint_titulo_livro">Título da obra literária</string>
+    <string name="hint_autor_livro">Nome completo do autor</string>
+    <string name="texto_botao_registrar">Registrar dados do livro</string>
+    <string name="descricao_fab_avancar">Avançar para o resumo do livro</string>
+    <string name="descricao_fab_voltar">Retornar para a tela de cadastro</string>
+    <string name="texto_resumo_titulo_label">Título informado para o livro</string>
+    <string name="texto_resumo_autor_label">Autor informado para o livro</string>
+    <string name="texto_titulo_nao_informado">Título não fornecido</string>
+    <string name="texto_autor_nao_informado">Autor não fornecido</string>
+    <string name="erro_titulo_obrigatorio">O título do livro é obrigatório</string>
+    <string name="erro_titulo_curto">Informe ao menos 2 caracteres para o título</string>
+    <string name="erro_autor_obrigatorio">O nome do autor é obrigatório</string>
+    <string name="erro_autor_curto">Informe ao menos 2 caracteres para o autor</string>
+</resources>

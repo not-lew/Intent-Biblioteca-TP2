@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Conjunto de diretivas que orientam quais dados do aplicativo podem ser extraídos em processos de backup. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Caso seja necessário, utilize elementos include/exclude para refinar com precisão o que será enviado à nuvem. -->
+        <!--
+        <include .../>
+        <exclude .../>
+        -->
+    </cloud-backup>
+    <!--
+    A seção abaixo pode ser habilitada para controlar especificamente cenários de migração entre dispositivos.
+    <device-transfer>
+        <include .../>
+        <exclude .../>
+    </device-transfer>
+    -->
+</data-extraction-rules>

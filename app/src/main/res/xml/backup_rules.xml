@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Declaração de regras para cópia completa de dados do aplicativo em rotinas de backup automatizadas. -->
+<full-backup-content>
+    <!--
+    Utilize os elementos include e exclude abaixo para selecionar com clareza quais arquivos e diretórios
+    devem ser preservados ou ignorados durante o processo de backup.
+    <include domain="sharedpref" path="."/>
+    <exclude domain="sharedpref" path="device.xml"/>
+    -->
+</full-backup-content>

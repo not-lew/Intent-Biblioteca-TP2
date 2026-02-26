@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cor padrão utilizada para textos mais marcantes na interface. -->
+    <color name="corTextoPrincipal">#FF000000</color>
+    <!-- Cor aplicada a áreas de fundo claras que precisam de contraste suave. -->
+    <color name="corFundoClaro">#FFFFFFFF</color>
+    <color name="corErroCampo">#FFB00020</color>
+</resources>
